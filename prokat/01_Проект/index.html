@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Прокат спортивного инвентаря — RIDGE RENT</title>
+        <meta name="description" content="Каталог спортивного инвентаря, цены и оформление заявки на прокат.">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="top">
+            <a class="brand" href="#" onclick="show('home')">СПОРТ<span>ПРОКАТ</span></a>
+            <nav><a href="#" onclick="show('home')">Главная</a><a href="#" onclick="show('catalog')">Каталог</a><a href="#" id="myLink" onclick="show('my')">Мои заявки</a><a href="#" id="adminLink" onclick="show('admin')">Администрирование</a><a href="#" id="loginLink" onclick="show('login')">Войти</a><a href="#" id="regLink" onclick="show('register')">Регистрация</a><a href="#" id="logoutLink" onclick="logout()" hidden>Выйти</a></nav>
+        </header>
+        <main id="app"></main>
+        <footer><a class="brand" href="#">СПОРТ<span>ПРОКАТ</span></a><p>Учебный проект · Прокат спортивного инвентаря</p><span>© 2026 СПОРТ ПРОКАТ</span></footer>
+        <script src="app.js"></script>
+    </body>
+</html>
